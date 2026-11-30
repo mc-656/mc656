@@ -17,7 +17,7 @@ jobs:
             - uses: actions/checkout@v7.0.1
               name: Checkout
             - name: Revisar dependências
-              uses: actions/dependency-review-action@v4
+              uses: actions/dependency-review-action@v5
               with:
                 # Falha o PR se ele introduzir dependência com vulnerabilidade alta ou crítica.
                 fail-on-severity: high
